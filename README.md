@@ -1,3 +1,5 @@
+> **Discontinued:** this is PowMCP's contribution fork, archived for history. PowMCP's hosted service was discontinued on 2026-12-08.
+
 # Awesome Remote MCP Servers
 
 > 📧 **Subscribe to the Newsletter** Stay informed about new MCP servers and updates:
